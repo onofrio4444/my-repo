@@ -1,5 +1,5 @@
-def print_hello():
-    print('Hello, World!')
+def greet():
+    print('Greetings from DesoTech!')
 
-print_hello()
+greet()
 
