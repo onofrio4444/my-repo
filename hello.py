@@ -1,7 +1,7 @@
 # TODO: Add docs for this function
-def print_hello():
-    print('Hello, World')
+def greet():
+    print('Greetings from DesoTech!')
 
 # Print greeting message when the program starts
-print_hello()
+greet()
 
