@@ -1,0 +1,9 @@
+# Python bytecode folder
+__pycache__/
+
+# Log files
+*.log
+
+# build folders in root
+/build-*/
+
