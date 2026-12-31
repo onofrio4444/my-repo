@@ -1,4 +1,4 @@
 # Desired state of our application
-image: nginx:1.99-alpine
+image: nginx:1.27-alpine
 replicas: 2
 
